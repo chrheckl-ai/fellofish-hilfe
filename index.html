@@ -11,7 +11,7 @@
 /* Layout: eine schmale Anleitung fürs Smartphone; zwei Schritte, darin Karten mit nummerierten Handgriffen. */
 :root {
   --bg: #f4f8f6; --surface: #ffffff; --ink: #17251f; --muted: #55665f; --line: #d6e2dc;
-  --accent: #1d7a58; --accent-soft: #e2f3ea; --fish: #d9821f; --fish-soft: #fdf1e1;
+  --accent: #1d7a58; --accent-soft: #e2f3ea; --fish: #d9821f; --fish-text: #955006; --fish-soft: #fdf1e1;
   --shadow: 0 1px 2px rgba(23, 37, 31, .06), 0 6px 20px rgba(23, 37, 31, .06);
   --font-display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
   --font-body: "Atkinson Hyperlegible", "Segoe UI", system-ui, -apple-system, sans-serif;
@@ -20,7 +20,7 @@
 @media (prefers-color-scheme: dark) {
   :root {
     --bg: #0f1714; --surface: #16211d; --ink: #e2ece7; --muted: #9cb0a7; --line: #2a3a34;
-    --accent: #6fd1a6; --accent-soft: #1b3229; --fish: #f0a54a; --fish-soft: #2e2416;
+    --accent: #6fd1a6; --accent-soft: #1b3229; --fish: #f0a54a; --fish-text: #f0a54a; --fish-soft: #2e2416;
     --shadow: 0 1px 2px rgba(0,0,0,.4), 0 6px 20px rgba(0,0,0,.3);
     color-scheme: dark;
   }
@@ -71,7 +71,7 @@ section { padding-block: 36px 4px; display: grid; gap: 16px; }
   padding: 16px 18px; display: grid; gap: 10px; min-width: 0;
 }
 .card .tag { font-size: .75rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); }
-.card .tag.warn { color: var(--fish); }
+.card .tag.warn { color: var(--fish-text); }
 ol.do { margin: 0; padding-left: 1.4em; display: grid; gap: 7px; }
 ol.do li::marker { color: var(--accent); font-weight: 700; }
 ol.do li.final { font-weight: 700; }
